@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="icon" type="image/png" href="icon.png">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Classified Letters – File L</title>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;700&display=swap" rel="stylesheet">
+
+    <style>
+
+        body {
+            background: #090010;
+            font-family: "JetBrains Mono", monospace;
+            color: #d8b4ff;
+            text-align: center;
+            padding-top: 40px;
+        }
+
+        .letters-title {
+            font-size: 38px;
+            letter-spacing: 4px;
+            margin-bottom: 40px;
+            text-shadow: 0 0 18px #a020f0;
+        }
+
+        .letters-grid {
+            width: 90%;
+            margin: auto;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 40px;
+        }
+
+        /* ENVELOPE DESIGN */
+        .envelope {
+            width: 180px;
+            height: 130px;
+            background: #f3e7d3;
+            border-radius: 10px;
+            position: relative;
+            cursor: pointer;
+            box-shadow: 0 0 25px rgba(150, 90, 255, 0.35);
+            transition: 0.3s ease;
+        }
+
+        .envelope:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 0 35px rgba(190, 120, 255, 0.55);
+        }
+
+        /* TRIANGULAR FLAP */
+        .envelope::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 60%;
+            background: #eedfc7;
+            clip-path: polygon(0 0, 100% 0, 50% 100%);
+        }
+
+        .env-label {
+            position: absolute;
+            bottom: 10px;
+            width: 100%;
+            text-align: center;
+            color: #4a3a2a;
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        /* POPUP LETTER */
+        #letter-popup {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(0,0,0,0.65);
+            backdrop-filter: blur(4px);
+            justify-content: center;
+            align-items: center;
+            z-index: 999;
+        }
+
+        .letter-box {
+            width: 350px;
+            padding: 25px;
+            background: #fffdf8;
+            border-radius: 12px;
+            color: #3a2d1a;
+            box-shadow: 0 0 25px rgba(200, 150, 255, 0.4);
+            text-align: left;
+            position: relative;
+            animation: fadeIn 0.4s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: scale(0.85); }
+            to   { opacity: 1; transform: scale(1); }
+        }
+
+        .close-btn {
+            position: absolute;
+            top: 8px;
+            right: 12px;
+            font-size: 22px;
+            cursor: pointer;
+            color: #6d4a7f;
+        }
+
+        .close-btn:hover {
+            color: #a020f0;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <a href="index.html" class="back-btn" style="position:absolute; top:20px; left:20px; color:#cdaaff; text-decoration:none; font-size:20px;">
+        ← Back
+    </a>
+
+    <h1 class="letters-title">CLASSIFIED LETTERS – FILE L</h1>
+
+    <div class="letters-grid">
+        <div class="envelope" onclick="openLetter(1)"> <div class="env-label">L-01</div> </div>
+        <div class="envelope" onclick="openLetter(2)"> <div class="env-label">L-02</div> </div>
+        <div class="envelope" onclick="openLetter(3)"> <div class="env-label">L-03</div> </div>
+        <div class="envelope" onclick="openLetter(4)"> <div class="env-label">L-04</div> </div>
+        <div class="envelope" onclick="openLetter(5)"> <div class="env-label">L-05</div> </div>
+        <div class="envelope" onclick="openLetter(6)"> <div class="env-label">L-06</div> </div>
+        <div class="envelope" onclick="openLetter(7)"> <div class="env-label">L-07</div> </div>
+        
+    </div>
+
+    <!-- POPUP LETTER BOX -->
+    <div id="letter-popup">
+        <div class="letter-box">
+            <div class="close-btn" onclick="closeLetter()">✖</div>
+            <p id="letter-text"></p>
+        </div>
+    </div>
+
+    <script>
+        const letters = {
+            1: "Happy birthday ayu, I've known you since we were little children and I'm glad we stayed together all this while, you're a brother for life and i miss you but I find you in little parts of my daily life always so it's alright. See you soon. Love you😘~ Arjun",
+            2: "Happy Birthday my travis scott finally not a teenager anymore(welcome to unc category) have a less eventful year pls and see you in Sydney👊🏻~ Kunwar",
+            3: "Happy birthday hottie🔥🔥...bhai finally 20 years ka hogaya...Kuch karne se pehle ab sochna shuru kardein...Have fun bhai🎊 Buddha👴👴~Hisham",
+            4: "Humari dosti aisi ho, road par pite tu aur galti meri ho, that line sums up how my frienship has been with you for 17 years, YOu may not be there at all the highs but you are defininetly there at all the lows, and no one is better at that than you. Happy birthday nigga🫂~Aryan",
+            5: "Happy birthday mote, need japan 27 to come true. Keep being crazy. More ghost hauntings to come, let's take it out of Delhi now. Nanital and astroport were crazy trips. On my life JEE rants can't be forgotten. Don't know in which cities we will be living in the future but make sure we keep meeting and cracking up the world as always. HBD MY FAVOURITE NEPALI!!!! More beers and cars. ~ Siddharth",
+            6: "Happy birthday scrawny ass mf, its been like 5-6 years since i met your dumb ass sitting behind me in class. From fortnite to late night calla to just fucking arnd i didn't think i'd find a brother like you. Zyada tareef kardi bkl ab tu mil bas parso fir gaand maaru teri. Love you meri jaan. See you soon🥰🫃🏻~ Noni",
+            7: "Letter 07 message."
+        };
+
+        function openLetter(num) {
+            document.getElementById("letter-text").innerText = letters[num];
+            document.getElementById("letter-popup").style.display = "flex";
+        }
+
+        function closeLetter() {
+            document.getElementById("letter-popup").style.display = "none";
+        }
+    </script>
+
+</body>
+</html>
+

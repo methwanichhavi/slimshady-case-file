@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Slim Shady Case File</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<link rel="icon" type="image/png" href="icon.png">
+
+<body>
+
+
+    <body>
+
+        <!-- MENU BUTTON ALWAYS VISIBLE -->
+        <div id="menu-button">≡</div>
+    
+        <!-- SIDE MENU -->
+        <div id="side-menu">
+            <ul>
+                <li class="about">About ▸
+                    <ul class="submenu">
+                        <li><a href="about-slimshady.html">My Slim Shady</a></li>
+                        <li><a href="about-us.html">Us</a></li>
+                    </ul>
+                </li>
+                <li><a href="memory-lane.html">Memory Lane</a></li>
+                <li><a href="shady-facts.html">Shady Facts</a></li>
+                <li><a href="playlist.html">Playlist</a></li>
+                <li><a href="letters.html">Letters</a></li>
+                <li><a href="scan-me.html">Scan Me</a></li>
+            </ul>
+        </div>
+    
+        <!-- PASSWORD SCREEN -->
+        <div id="password-screen">
+            <h1 class="unlock-text">unlock your surprise</h1>
+            <input type="password" id="password-input" placeholder="enter password">
+            <button id="enter-btn">enter</button>
+            <p id="error-message"></p>
+        </div>
+    
+    
+        <!-- 🌟 MAIN CONTENT WRAPPER (YOU WERE MISSING THIS) -->
+        <div id="main-content" style="display:none;">
+    
+            <!-- INTRO OVERLAY -->
+            <div id="intro-overlay" style="display:none;">
+    
+                <!-- ACCESS GRANTED -->
+                <h1 id="access-text">ACCESS GRANTED</h1>
+    
+                <!-- Video -->
+                <video id="cctv-video" src="glitch.mp4" muted></video>
+    
+                <!-- Smoke Fade -->
+                <div id="smoke-fade"></div>
+    
+                <!-- Final Quote -->
+                <h1 id="intro-final-text">SOME STORIES DON’T BEGIN, THEY BREAK IN.</h1>
+    
+            </div>
+    
+    
+            <!-- REAL HOMEPAGE (AFTER INTRO) -->
+            <div id="homepage-real" style="display:none;">
+                <h1 class="homepage-title">Welcome to the Case File</h1>
+                <p class="homepage-subtitle">AARORA-010</p>
+            </div>
+    
+        </div>
+    
+        <script src="script.js"></script>
+    
+    </body>
+    
+</html>

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="icon" type="image/png" href="icon.png">
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Playlist — Slim Shady Case File</title>
+
+    <!-- CSS FILE -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- GOOGLE FONT -->
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<script>
+    if (sessionStorage.getItem("introPlayed") !== "true") {
+        window.location.href = "index.html";
+    }
+</script>
+
+
+<body class="playlist-body">
+
+    <!-- MENU BUTTON TO GO BACK -->
+    <a href="index.html" class="back-btn">⟵ Back</a>
+
+    <h1 class="playlist-title">Slowly, Forever — Our Playlist</h1>
+
+    <div class="playlist-grid">
+
+        <!-- 1 -->
+        <div class="track">
+            <div class="vinyl">
+                <img src="open-arms.jpg" class="album">
+            </div>
+            <p class="song">Open Arms</p>
+            <p class="artist">SZA ft. Travis Scott</p>
+        </div>
+
+        <!-- 2 -->
+        <div class="track">
+            <div class="vinyl">
+                <img src="bound-2.jpeg" class="album">
+            </div>
+            <p class="song">Bound 2</p>
+            <p class="artist">Kanye West</p>
+        </div>
+
+        <!-- 3 -->
+        <div class="track">
+            <div class="vinyl">
+                <img src="so-high-school.webp" class="album">
+            </div>
+            <p class="song">So High School</p>
+            <p class="artist">Taylor Swift</p>
+        </div>
+
+        <!-- 4 -->
+        <div class="track">
+            <div class="vinyl">
+                <img src="18.png" class="album">
+            </div>
+            <p class="song">18</p>
+            <p class="artist">One Direction</p>
+        </div>
+
+        <!-- 5 -->
+        <div class="track">
+            <div class="vinyl">
+                <img src="video-games.jpeg" class="album">
+            </div>
+            <p class="song">Video Games</p>
+            <p class="artist">Lana Del Rey</p>
+        </div>
+
+        <!-- 6 -->
+        <div class="track">
+            <div class="vinyl">
+                <img src="night-we-met.jpeg" class="album">
+            </div>
+            <p class="song">The Night We Met</p>
+            <p class="artist">Lord Huron</p>
+        </div>
+
+        <!-- 7 -->
+        <div class="track">
+            <div class="vinyl">
+                <img src="apocalypse.avif" class="album">
+            </div>
+            <p class="song">Apocalypse</p>
+            <p class="artist">Cigarettes After Sex</p>
+        </div>
+
+        <!-- 8 -->
+        <div class="track">
+            <div class="vinyl">
+                <img src="slut.webp" class="album">
+            </div>
+            <p class="song">Slut! (Taylor’s Version)</p>
+            <p class="artist">Taylor Swift</p>
+        </div>
+
+        <!-- 9 (REPLACED IRIS with DRESS) -->
+        <div class="track">
+            <div class="vinyl">
+                <img src="dress.webp" class="album">
+            </div>
+            <p class="song">Dress</p>
+            <p class="artist">Taylor Swift</p>
+        </div>
+
+    </div>
+
+    <a href="https://open.spotify.com/playlist/0yvNEUPqV7TP58csyBpmd6?si=9R9l846qSUSyF_l_ngY1IA"
+       target="_blank"
+       class="spotify-link">
+       OPEN SPOTIFY PLAYLIST
+    </a>
+
+</body>
+</html>

@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="icon" type="image/png" href="icon.png">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Us — Case File</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;700&display=swap" rel="stylesheet">
+
+    <style>
+
+        body {
+            background: #0a000f;
+            color: white;
+            font-family: "JetBrains Mono", monospace;
+            padding-bottom: 60px;
+        }
+
+        .back-btn {
+            color: #d38aff;
+            text-decoration: none;
+            font-size: 18px;
+            display: inline-block;
+            margin: 25px;
+        }
+
+        .us-title {
+            text-align: center;
+            font-size: 38px;
+            margin-top: 10px;
+            color: #a020f0;
+            text-shadow: 0 0 20px #a020f0;
+        }
+
+        /* PHOTO GRID */
+        .us-photo-grid {
+            width: 90%;
+            max-width: 900px;
+            margin: 40px auto;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 25px;
+        }
+
+        .us-photo-grid img {
+            width: 100%;
+            border-radius: 14px;
+            box-shadow: 0 0 18px rgba(140, 50, 255, 0.35);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .us-photo-grid img:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 25px rgba(170, 100, 255, 0.55);
+        }
+
+        /* QUIZ SECTION */
+        .quiz-section {
+            width: 90%;
+            max-width: 750px;
+            margin: 60px auto;
+            text-align: center;
+        }
+
+        .quiz-title {
+            font-size: 32px;
+            color: #caa2ff;
+            text-shadow: 0 0 14px #8a34ff;
+            margin-bottom: 40px;
+        }
+
+        .quiz-block {
+            margin-bottom: 35px;
+        }
+
+        .quiz-question {
+            font-size: 20px;
+            margin-bottom: 20px;
+        }
+
+        .quiz-options button {
+            background: #22002e;
+            color: #e4c9ff;
+            border: 1px solid #7728a0;
+            padding: 10px 16px;
+            margin: 6px;
+            border-radius: 6px;
+            font-size: 15px;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+
+        .quiz-options button:hover {
+            background: #3a004b;
+            transform: scale(1.06);
+        }
+
+        .quiz-result {
+            margin-top: 12px;
+            font-size: 17px;
+            color: #d9b6ff;
+            display: none;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(0.9); opacity:0.4; }
+            50% { transform: scale(1.05); opacity:1; }
+            100% { transform: scale(1); opacity:1; }
+        }
+        .us-photo-item {
+    text-align: center;
+}
+
+.caption {
+    margin-top: 10px;
+    font-size: 14px;
+    color: #d6b6ff;
+    opacity: 0.85;
+    letter-spacing: 0.5px;
+}
+
+
+    </style>
+
+</head>
+<body>
+
+    <a href="index.html" class="back-btn">← Back</a>
+
+    <h1 class="us-title">Us — Case File #US-01</h1>
+
+    <!-- PHOTO GRID -->
+    <div class="us-photo-grid">
+
+        <div class="us-photo-item">
+            <img src="US 1.png">
+            <p class="caption">Us being guniea parents.</p>
+        </div>
+    
+        <div class="us-photo-item">
+            <img src="US 2.png">
+            <p class="caption">Your forehead kisses are my favourite.</p>
+        </div>
+    
+        <div class="us-photo-item">
+            <img src="US 3.png">
+            <p class="caption">Actual candid moment.</p>
+        </div>
+    
+        <div class="us-photo-item">
+            <img src="US 4.png">
+            <p class="caption">Two idiots climbing rocks to take cute pics.</p>
+        </div>
+    
+        <div class="us-photo-item">
+            <img src="US 5.png">
+            <p class="caption">Sydney feels better with you.</p>
+        </div>
+    
+        <div class="us-photo-item">
+            <img src="US 6.png">
+            <p class="caption">Power couple energy only.</p>
+        </div>
+    
+        <div class="us-photo-item">
+            <img src="US 7.png">
+            <p class="caption">Adorbs.</p>
+        </div>
+    
+        <div class="us-photo-item">
+            <img src="US 8.png">
+            <p class="caption">My safe place.</p>
+        </div>
+    
+    </div>
+    
+    <!-- QUIZ -->
+    <div class="quiz-section">
+
+        <h2 class="quiz-title">Compatibility Check — File #US-Q1</h2>
+
+        <!-- Q1 -->
+        <div class="quiz-block">
+            <p class="quiz-question">1. What is our vibe?</p>
+
+            <div class="quiz-options">
+                <button onclick="showResult(1, '92% — magnetic chaos, cute and explosive.')">Magnetic Chaos</button>
+                <button onclick="showResult(1, '97% — the universe ships us.')">Fated Idiots</button>
+                <button onclick="showResult(1, '84% — soft danger + eye contact crimes.')">Slow-burn Tension</button>
+            </div>
+
+            <div id="result1" class="quiz-result"></div>
+        </div>
+
+        <hr style="width:60%;opacity:0.2;margin:35px auto;">
+
+        <!-- Q2 -->
+        <div class="quiz-block">
+            <p class="quiz-question">2. What describes us on our best days?</p>
+
+            <div class="quiz-options">
+                <button onclick="showResult(2, '98% — laughter, teasing, soft smiles.')">Stupidly Happy</button>
+                <button onclick="showResult(2, '95% — partners in crime + plotting nonsense.')">Chaotic Duo</button>
+                <button onclick="showResult(2, '90% — the room feels smaller when it’s just us.')">Locked-In Energy</button>
+            </div>
+
+            <div id="result2" class="quiz-result"></div>
+        </div>
+
+        <hr style="width:60%;opacity:0.2;margin:35px auto;">
+
+        <!-- Q3 -->
+        <div class="quiz-block">
+            <p class="quiz-question">3. What’s our downfall?</p>
+
+            <div class="quiz-options">
+                <button onclick="showResult(3, '87% — too stubborn, too in love, too dramatic.')">Passionate Idiots</button>
+                <button onclick="showResult(3, '91% — overthinking champions of the world.')">Braincell Shortage</button>
+                <button onclick="showResult(3, '94% — feelings too strong for our own good.')">Emotional Menaces</button>
+            </div>
+
+            <div id="result3" class="quiz-result"></div>
+        </div>
+
+    </div>
+
+<script>
+    function showResult(num, text) {
+        const box = document.getElementById("result" + num);
+        box.innerHTML = text;
+        box.style.display = "block";
+        box.style.animation = "pulse 1.2s ease";
+        setTimeout(() => { box.style.animation = ""; }, 1300);
+    }
+</script>
+
+</body>
+</html>
+
+

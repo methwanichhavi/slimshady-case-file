@@ -1,0 +1,10 @@
+<svg width="800" height="800" viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <radialGradient id="fog" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#a020f0" stop-opacity="0.35"></stop>
+    <stop offset="70%" stop-color="#5a0080" stop-opacity="0.1"></stop>
+    <stop offset="100%" stop-color="#000000" stop-opacity="0"></stop>
+  </radialGradient>
+</defs>
+<rect width="800" height="800" fill="url(#fog)"></rect>
+</svg>
